@@ -137,8 +137,8 @@ NEXT_PUBLIC_APP_URL="http://localhost:3000"
 1.  **Clone the Repository:**
 
     ```sh
-    git clone <your-repo-url>
-    cd copilot-sales
+    git clone https://github.com/Zivanika/Customer-Support-Ai.git
+    cd Customer-Support-Ai
     ```
 
 2.  **Install Dependencies:**
